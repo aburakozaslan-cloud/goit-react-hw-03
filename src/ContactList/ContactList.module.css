@@ -1,0 +1,25 @@
+/* Kartların dizildiği ana liste (ul) */
+.list {
+  display: grid;
+  /* Ekran genişliğine göre kartları yan yana dizer, minimum 300px genişlik verir */
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); 
+  gap: 20px;            /* Kartlar arasındaki boşluk */
+  padding: 0;
+  margin: 0;
+  list-style: none;     /* Liste noktalarını kaldırır */
+}
+
+/* Rehber boş olduğunda çıkan mesaj */
+.emptyMessage {
+  font-size: 18px;
+  color: #757575;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* Mobilde (dar ekranlarda) kartların birbirine yapışmaması için */
+@media (max-width: 480px) {
+  .list {
+    grid-template-columns: 1fr; /* Mobilde kartlar tek sütun olur */
+  }
+}

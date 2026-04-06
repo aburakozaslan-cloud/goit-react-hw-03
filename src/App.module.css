@@ -1,0 +1,10 @@
+.form {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form h1 {
+    font-size: 32px;
+    margin-bottom: 24px;
+}

@@ -1,0 +1,59 @@
+/* Kartın dış çerçevesi */
+.item {
+  display: flex;
+  justify-content: space-between; /* İçeriği sola, butonu sağa iter */
+  align-items: center;           /* Dikeyde her şeyi ortalar */
+  padding: 12px 16px;
+  border: 1px solid #000;        /* Görseldeki gibi siyah ince çerçeve */
+  border-radius: 4px;
+  background-color: #fff;
+  min-width: 250px;
+}
+
+/* Sol taraftaki isim ve numara alanı */
+.info {
+  display: flex;
+  flex-direction: column;        /* İsim ve numarayı alt alta koyar */
+  gap: 8px;                      /* Aralarındaki boşluk */
+}
+
+/* İsim satırı */
+.name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Numara satırı */
+.number {
+  margin: 0;
+  font-size: 15px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Delete Butonu */
+.btn {
+  padding: 4px 12px;
+  background-color: #efefef;
+  color: #000;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #e5e5e5;
+  border-color: #000;
+}
+
+.btn:active {
+  background-color: #d5d5d5;
+}

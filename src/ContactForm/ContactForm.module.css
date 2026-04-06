@@ -1,0 +1,70 @@
+/* Ana Form Kutusu (Siyah ince çerçeveli olan) */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 320px; /* Görseldeki gibi dar yapı */
+  padding: 20px;
+  border: 1.5px solid #000; /* Belirgin siyah çerçeve */
+  border-radius: 4px;
+  background-color: #fff;
+  margin-bottom: 25px;
+}
+
+/* Input ve Label'ı paketleyen grup */
+.fieldWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+/* Etiketler (Name, Number) */
+.label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+
+/* Giriş alanları */
+.input {
+  width: 100%; /* fieldWrapper içinde tam genişlik */
+  padding: 6px 8px;
+  border: 1px solid #767676;
+  border-radius: 2px;
+  font-size: 14px;
+  box-sizing: border-box; /* Padding'in genişliği bozmasını engeller */
+}
+
+.input:focus {
+  outline: 2px solid #005fcc; /* Fokuslanınca mavi çerçeve */
+}
+
+/* Hata Mesajları */
+.error {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+/* Add Contact Butonu */
+.btn {
+  width: fit-content;
+  margin: 10px auto 0 auto; /* Görseldeki gibi ortalı durması için */
+  padding: 4px 12px;
+  background-color: #efefef;
+  color: #000;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #e5e5e5;
+}
+
+.btn:active {
+  background-color: #d5d5d5;
+}
